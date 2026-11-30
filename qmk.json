@@ -1,7 +1,6 @@
 {
     "userspace_version": "1.1",
     "build_targets": [
-        ["sofle/rev1", "arminveres"],
         ["zsa/moonlander", "arminveres"],
         ["crkbd/rev1", "arminveres"]
     ]
